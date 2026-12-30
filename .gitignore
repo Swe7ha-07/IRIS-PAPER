@@ -1,0 +1,11 @@
+
+PlantDoc-Dataset/
+.env
+.env.*
+.venv/
+venv/
+__pycache__/
+.DS_Store
+
+PlantDoc-Dataset.zip
+node_modules/
